@@ -1,0 +1,45 @@
+/* Tailwind CSS ko project me load kar raha hai */
+@import "tailwindcss";
+
+/* Poore app ka font Rubik set kar diya */
+body {
+    font-family: 'Rubik', sans-serif;
+}
+
+/* Jab Sidebar Band (Collasped) HO */
+/* Sidebar band hone par jo chhota dot / bullet dikh raha hota hai usko hide kar rahe hain */
+.ps-collapsed .ps-menu-button::before {
+    display: none !important;
+}
+
+/* Sidebar band hone par - SubMenu ka arrow (▶ / ▼) bilkul nahi dikhna chahiye */
+.ps-collapsed .ps-submenu-expand-icon {
+    display: none !important;
+}
+
+/* Jab Sidebar Khula (Expanded) Ho */
+/* Sidebar jab open ho tab SubMenu ka arrow wapas dikhna chahiye */
+.ps-sidebar-root:not(.ps-collapsed) .ps-submenu-expand-icon {
+    display: flex !important;
+}
+
+/* Arrow Animation (Smooth Feel) */
+/* Arrow jab ghoome / move kare to smooth animation lage (buttery smooth) */
+.ps-submenu-expand-icon {
+    transition: transform 0.25s ease;
+}
+
+/* Jab mouse kisi menu item ke upar le jaate hain (hover), tab ye rule apply hota hai */
+/* Menu item ka background color change kar dete hain, taaki hover pe clearly pata chale ki kaunsa item select hua hai */
+.ps-menu-button:hover {
+    background-color: rgb(190, 219, 255) !important; 
+}
+
+/* Jab koi menu item ACTIVE ho jata hai (matlab jis page par user abhi present hai), tab ye CSS rule apply hota hai */
+/* Active menu item ka background color light blue kar deta hai taaki user ko pata chale "yehi current page hai" */
+/* Active menu item ka text color white kar deta hai taaki text clearly dikhai de */
+/* .ps-menu-button.active {
+    background-color: rgb(184, 230, 254) !important;
+    color: white;
+} */
+

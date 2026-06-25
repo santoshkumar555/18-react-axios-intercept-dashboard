@@ -1,0 +1,28 @@
+.header {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: white;
+}
+
+.darkHeader {
+    background-color: #1f2937;
+    border-bottom: 1px solid #374151;
+}
+
+.iconBtn {
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.iconBtn:hover {
+    background-color: #e5e7eb;
+}
+
+.darkIconBtn:hover {
+    background-color: #374151;
+}
